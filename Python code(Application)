@@ -2,25 +2,36 @@ print("Welcome to my Personal Data Collection Application!\n")
 print("Please enter your personal information below.")
 
 name = input("What is your full name? ")
-age = input("What is your age? ")
+age = int(input("What is your age?"))
 gender = input("What is your gender? ")
 favorite_color = input("What is your favorite color? ")
 Height = float(input("What is your height(cm)? "))
 weight = int(input("What is your weight(kg)? "))
 address = input("What is your address? ")  
-
 m_number = input("What is your mobile number? ")
 if len(m_number) == 10 and m_number.isdigit(): 
     print("Valid mobile number.")
 else:
     print("Invalid mobile number. Please enter a 10-digit number.")
    
+email = input("What is your email address(Exampl@gmail.com)? ")
+print("your data is here  we are collecting your personal information now...")
+print("\n" f"your name is {name}")
+print(f"your are {age} years old,Type: {type(age)}, ID: {id(age)}")
+print(f"You are {gender}, Type: {type(gender)}, ID: {id(gender)}")
+print(f"your favorite color is {favorite_color}, Type: {type(favorite_color)}, ID: {id(favorite_color)}")
+print(f"your height is {Height} cm , Type: {type(Height)}, ID: {id(Height)}")
+print(f"your weight is {weight} kg, Type: {type(weight)}, ID: {id(weight)}")
+print(f"Your address is {address}, Type: {type(address)}, ID: {id(address)}")
+print(f"your mobile number is {m_number}, Type: {type(m_number)}, ID: {id(m_number)}")
+print(f"and your email address is {email}, Type: {type(email)}, ID: {id(email)} ")
 
-email = input("What is your email address? ")
-
-
-print("\n" f"your name is {name} and your age is {age} years old. You are {gender} and your favorite color is {favorite_color}.\n your height is {Height} cm and your weight is {weight} kg.\n Your address is {address}, your mobile number is {m_number}, and your email address is {email} ")
+print("\nYour personal information has been collected successfully!")
 
 
 
-print("\nThank you for providing your personal information!")
+
+
+
+
+
